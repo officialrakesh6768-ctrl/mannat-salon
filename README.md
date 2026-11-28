@@ -68,13 +68,19 @@ REACT_APP_FACEBOOK_URL=https://...
 REACT_APP_TIKTOK_URL=https://...
 ```
 
-## Deploy
+## Deploy to Netlify
 
-Any static host works (Netlify, Vercel, Cloudflare Pages, cPanel):
-- Base directory: `frontend`
-- Build command: `yarn build`
-- Publish directory: `frontend/build`
-- Add the environment variables above in the host's settings.
+Import this repository in Netlify. The checked-in `netlify.toml` configures the
+frontend base directory, `yarn build` command, `build` publish directory, and
+the rewrite needed for React Router routes such as `/services` to work on
+direct visits and page refreshes.
+
+Add any EmailJS or optional settings above in the site's Netlify environment
+variables before deploying. Netlify will rebuild the site when you push
+changes to the connected branch.
+
+The generated site can also be hosted on other static hosts using the
+`frontend` directory and the `yarn build` command.
 
 ## Content & images
 
