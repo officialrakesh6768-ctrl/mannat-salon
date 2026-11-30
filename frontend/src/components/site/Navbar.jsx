@@ -27,10 +27,10 @@ export const Navbar = () => {
           onClick={() => setOpen(false)}
         >
           <img
-            src="/images/new-logo-transparent.png"
+            src="/images/mlogo.png"
             alt="Mannat Hair & Beauty Salon"
-            width="1774"
-            height="887"
+            width="1536"
+            height="1024"
             className="h-[76px] w-auto object-contain md:h-[84px]"
           />
         </a>

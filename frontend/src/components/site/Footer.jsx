@@ -7,10 +7,10 @@ export const Footer = () => (
         <div className="md:col-span-5">
           <a href="/" aria-label="Mannat Hair & Beauty Salon home" className="inline-flex">
             <img
-              src="/images/new-logo-transparent.png"
+              src="/images/mlogo.png"
               alt="Mannat Hair & Beauty Salon"
-              width="1774"
-              height="887"
+              width="1536"
+              height="1024"
               loading="lazy"
               className="h-[88px] w-auto object-contain brightness-0 invert opacity-90 md:h-[104px]"
             />
